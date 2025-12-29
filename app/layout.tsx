@@ -4,7 +4,6 @@ import './globals.css';
 import Navigation from '@/components/layout/navigation';
 import Footer from '@/components/layout/footer';
 
-
 const inter = Inter({
   subsets: ['latin'],
   variable: '--font-inter',
@@ -121,7 +120,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="antialiased selection:bg-yellow-500 selection:text-black">
+      <body className="antialiased selection:bg-yellow-400 selection:text-emerald-900">
         <Navigation />
         <main>{children}</main>
         <Footer />

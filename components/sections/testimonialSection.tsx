@@ -12,7 +12,7 @@ const testimonials: Testimonial[] = [
   {
     id: 'testimonial-1',
     quote:
-      "The Heatmaps alone saved me from a bad Gold trade last week. I saw the divergence instantly. Aureus doesn't guess; it knows.",
+      'The Heatmaps alone saved me from a bad Gold trade last week. I saw the divergence instantly. Aureus doesn\'t guess; it knows.',
     author: 'James D.',
     role: 'Forex Trader',
     initials: 'JD',
@@ -37,45 +37,40 @@ const testimonials: Testimonial[] = [
 
 export default function TestimonialsSection() {
   return (
-    <section className="py-20 bg-[#011c16] border-t border-emerald-900">
+    <section className="py-20 border-t border-emerald-100 bg-white/50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
         <div className="text-center mb-16">
-          <h2 className="text-3xl font-bold text-white mb-4 serif">
+          <h2 className="text-3xl font-bold text-emerald-950 mb-4 serif">
             What The <span className="gold-text">Inner Circle</span> Is Saying
           </h2>
-          <p className="text-emerald-200">
+          <p className="text-emerald-700">
             Real feedback from traders using the Aureus Advantage.
           </p>
         </div>
 
-        {/* Testimonials Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {testimonials.map((testimonial) => (
             <div
               key={testimonial.id}
-              className="glass-panel p-6 rounded-lg border border-emerald-800 relative hover:border-emerald-600 transition-colors"
+              className="glass-panel p-6 rounded-lg border border-white/60 relative hover:border-white/80 transition-colors"
             >
-              {/* Quote Mark */}
-              <div className="text-4xl text-emerald-700 absolute top-4 left-4 opacity-50 serif">
+              <div className="text-4xl text-emerald-200 absolute top-4 left-4 serif">
                 &quot;
               </div>
 
-              {/* Quote Text */}
-              <p className="text-emerald-100 italic mb-6 relative z-10 pt-4">
+              <p className="text-emerald-800 italic mb-6 relative z-10 pt-4">
                 &quot;{testimonial.quote}&quot;
               </p>
 
-              {/* Author Info */}
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-emerald-800 flex items-center justify-center text-white font-bold">
+                <div className="w-10 h-10 rounded-full bg-emerald-100 border border-emerald-200 flex items-center justify-center text-emerald-800 font-bold shadow-sm">
                   {testimonial.initials}
                 </div>
                 <div>
-                  <div className="text-white font-bold text-sm">
+                  <div className="text-emerald-950 font-bold text-sm">
                     {testimonial.author}
                   </div>
-                  <div className="text-yellow-500 text-[10px] uppercase">
+                  <div className="text-yellow-600 text-[10px] uppercase">
                     {testimonial.role}
                   </div>
                 </div>

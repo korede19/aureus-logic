@@ -6,10 +6,13 @@
   --font-jetbrains: 'JetBrains Mono', monospace;
 }
 
+/* Ethereal Light Theme - "Bank Note" Aesthetic */
 body {
   font-family: var(--font-inter);
-  background-color: #022c22;
-  color: #f8fafc;
+  /* Very pale, crisp emerald gradient */
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  background-attachment: fixed;
+  color: #064e3b; /* Emerald 900 for text */
 }
 
 h1,
@@ -24,57 +27,48 @@ h3,
 }
 
 @layer utilities {
+  /* Darker Gold for Contrast on Light Background */
   .gold-text {
-    color: #fbbf24;
+    color: #d97706; /* Yellow-600 */
   }
 
   .gold-border {
-    border-color: #fbbf24;
+    border-color: #d97706;
   }
 
   .gold-bg {
     background-color: #fbbf24;
   }
 
+  /* Crystalline Light Glass Panel */
   .glass-panel {
-    background: rgba(6, 78, 59, 0.4);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(251, 191, 36, 0.15);
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 10px 40px rgba(6, 78, 59, 0.05);
   }
 
+  /* Dark Panel for Contrast (Terminal) */
   .glass-panel-dark {
-    background: rgba(2, 44, 34, 0.8);
+    background: rgba(6, 78, 59, 0.9);
     backdrop-filter: blur(12px);
-    border: 1px solid rgba(6, 95, 70, 0.5);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    color: white;
   }
 
   .glass-panel-light {
-    background: rgba(255, 255, 255, 0.03);
+    background: rgba(255, 255, 255, 0.85);
     backdrop-filter: blur(8px);
-    border: 1px solid rgba(255, 255, 255, 0.05);
-  }
-
-  .bg-velvet-dark {
-    background-color: #022c22;
-  }
-
-  .bg-scanline {
-    background: linear-gradient(
-      to bottom,
-      rgba(255, 255, 255, 0),
-      rgba(255, 255, 255, 0) 50%,
-      rgba(0, 0, 0, 0.2) 50%,
-      rgba(0, 0, 0, 0.2)
-    );
-    background-size: 100% 4px;
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
   }
 
   .text-glow {
-    text-shadow: 0 0 10px rgba(251, 191, 36, 0.3);
+    text-shadow: 0 0 20px rgba(251, 191, 36, 0.6);
   }
 
   .border-glow {
-    box-shadow: 0 0 15px rgba(6, 95, 70, 0.5);
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.2);
   }
 
   .fade-in {
@@ -90,5 +84,36 @@ h3,
       opacity: 1;
       transform: translateY(0);
     }
+  }
+
+  /* Image Masks */
+  .image-mask {
+    mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+  }
+
+  /* Background Bulls & Bears */
+  .bg-watermark {
+    position: fixed;
+    z-index: -1;
+    opacity: 0.06;
+    pointer-events: none;
+    mix-blend-mode: multiply;
+  }
+
+  .bull-watermark {
+    bottom: -5%;
+    left: -5%;
+    width: 45vw;
+    height: auto;
+    transform: rotate(-10deg);
+  }
+
+  .bear-watermark {
+    top: -5%;
+    right: -5%;
+    width: 45vw;
+    height: auto;
+    transform: rotate(10deg);
   }
 }

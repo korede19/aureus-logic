@@ -1,6 +1,6 @@
-'use client';
+"use client";
 
-import { useRef } from 'react';
+import { useRef } from "react";
 import {
   Chart as ChartJS,
   CategoryScale,
@@ -10,19 +10,26 @@ import {
   Tooltip,
   Legend,
   ChartOptions,
-} from 'chart.js';
-import { Bar } from 'react-chartjs-2';
+} from "chart.js";
+import { Bar } from "react-chartjs-2";
 
-ChartJS.register(CategoryScale, LinearScale, BarElement, Title, Tooltip, Legend);
+ChartJS.register(
+  CategoryScale,
+  LinearScale,
+  BarElement,
+  Title,
+  Tooltip,
+  Legend
+);
 
 export default function HeatmapChart() {
   const chartRef = useRef<any>(null);
 
   const data = {
-    labels: ['GBP', 'USD', 'EUR', 'CAD', 'AUD', 'NZD', 'CHF', 'JPY'],
+    labels: ["GBP", "USD", "EUR", "CAD", "AUD", "NZD", "CHF", "JPY"],
     datasets: [
       {
-        label: 'Currency Strength Meter',
+        label: "Currency Strength Meter",
         data: [8.5, 6.2, 4.1, 1.5, -2.1, -3.5, -5.0, -8.2],
         backgroundColor: function (context: any) {
           const chart = context.chart;
@@ -41,11 +48,11 @@ export default function HeatmapChart() {
           );
 
           if (value > 0) {
-            gradient.addColorStop(0, '#14532d');
-            gradient.addColorStop(1, '#4ade80');
+            gradient.addColorStop(0, "#14532d");
+            gradient.addColorStop(1, "#4ade80");
           } else {
-            gradient.addColorStop(0, '#7f1d1d');
-            gradient.addColorStop(1, '#f87171');
+            gradient.addColorStop(0, "#7f1d1d");
+            gradient.addColorStop(1, "#f87171");
           }
 
           return gradient;
@@ -53,13 +60,13 @@ export default function HeatmapChart() {
         borderRadius: 4,
         borderWidth: 1,
         borderColor: function (context: any) {
-          return context.raw > 0 ? '#22c55e' : '#ef4444';
+          return context.raw > 0 ? "#22c55e" : "#ef4444";
         },
       },
     ],
   };
 
-  const options: ChartOptions<'bar'> = {
+  const options: ChartOptions<"bar"> = {
     responsive: true,
     maintainAspectRatio: false,
     plugins: {
@@ -77,10 +84,10 @@ export default function HeatmapChart() {
     scales: {
       y: {
         grid: {
-          color: '#064e3b',
+          color: "rgba(0,0,0,0.05)",
         },
         ticks: {
-          color: '#6ee7b7',
+          color: "#064e3b",
         },
         beginAtZero: true,
       },
@@ -89,9 +96,9 @@ export default function HeatmapChart() {
           display: false,
         },
         ticks: {
-          color: '#fbbf24',
+          color: "#d97706",
           font: {
-            weight: 'bold',
+            weight: "bold",
           },
         },
       },

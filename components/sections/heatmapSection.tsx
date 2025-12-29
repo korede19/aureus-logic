@@ -4,25 +4,25 @@ import HeatmapChart from "./heatMapChart";
 
 
 const marketStats = [
-  {
+{
     label: 'Strongest',
     value: 'GBP',
-    color: 'text-green-400',
+    color: 'text-green-600',
   },
   {
     label: 'Weakest',
     value: 'JPY',
-    color: 'text-red-400',
+    color: 'text-red-500',
   },
   {
     label: 'Oppty',
     value: 'GBPJPY Buy',
-    color: 'text-yellow-400',
+    color: 'text-yellow-600',
   },
   {
     label: 'Volatility',
     value: 'High',
-    color: 'text-white',
+    color: 'text-emerald-900',
   },
 ];
 
@@ -32,7 +32,7 @@ export default function HeatmapsSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4 serif">
+          <h2 className="text-3xl md:text-4xl font-bold text-black mb-4 serif">
             Real-Time{' '}
             <span className="gold-text">Institutional Heatmaps</span>
           </h2>
@@ -53,7 +53,7 @@ export default function HeatmapsSection() {
             {marketStats.map((stat, index) => (
               <div
                 key={index}
-                className="p-3 bg-emerald-900/50 rounded border border-emerald-700"
+                className="p-3  rounded border border-emerald-700"
               >
                 <div className="text-xs text-emerald-400 uppercase">
                   {stat.label}
