@@ -48,6 +48,12 @@ h3,
     border: 1px solid rgba(6, 95, 70, 0.5);
   }
 
+  .glass-panel-light {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
   .bg-velvet-dark {
     background-color: #022c22;
   }

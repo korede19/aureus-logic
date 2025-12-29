@@ -40,10 +40,10 @@ export default function Navigation() {
                 Intelligence
               </button>
               <button
-                onClick={() => scrollToSection('heatmaps')}
+                onClick={() => scrollToSection('human')}
                 className="hover:text-yellow-400 transition-colors px-3 py-2 rounded-md text-sm font-medium"
               >
-                Live Heatmaps
+                Founder
               </button>
               <a
                 href="https://www.capitalmarketsacademy.com"
@@ -111,10 +111,10 @@ export default function Navigation() {
                 Intelligence
               </button>
               <button
-                onClick={() => scrollToSection('heatmaps')}
+                onClick={() => scrollToSection('human')}
                 className="text-left hover:text-yellow-400 transition-colors px-3 py-2 rounded-md text-sm font-medium"
               >
-                Live Heatmaps
+                Founder
               </button>
               <a
                 href="https://www.capitalmarketsacademy.com"

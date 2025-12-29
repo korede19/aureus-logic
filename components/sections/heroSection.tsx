@@ -1,6 +1,6 @@
-'use client';
-
-import TechGrid from "../ui/techGrid";
+"use client"
+import Image from 'next/image';
+import TechGrid from '../ui/techGrid';
 
 export default function HeroSection() {
   const scrollToAccess = () => {
@@ -12,6 +12,17 @@ export default function HeroSection() {
 
   return (
     <header className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-velvet-dark">
+      {/* Human Element Background */}
+      <div className="absolute inset-0 z-0">
+        {/* <Image
+          src="https://images.unsplash.com/photo-1611974765270-ca1258634369?q=80&w=2064&auto=format&fit=crop"
+          alt="Trading environment"
+          fill
+          className="object-cover opacity-20 grayscale mix-blend-overlay"
+          priority
+        /> */}
+      </div>
+
       {/* Tech Background Grid */}
       <TechGrid />
 
